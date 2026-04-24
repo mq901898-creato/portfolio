@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+.hero {
+  text-align: center;
+}
+
+#role {
+  font-size: 50px;
+  transition: 0.5s ease;
+}
+
+.skills {
+  margin-top: 15px;
+  color: #aaa;
+  letter-spacing: 2px;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    filter: brightness(0.3);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
